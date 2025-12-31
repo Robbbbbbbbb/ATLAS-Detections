@@ -1,0 +1,41 @@
+{
+  "Exploit": {
+    "Type": "<Exposure,Misconfiguration,Threat Detection>",
+    "Severity": "<Critical,High,Medium,Low>",
+    "Name": "<Specify the name of the Exploit>",
+    "ATLAS Enriched": {
+      "ID": null,
+      "Enabled": true
+    }
+  },
+  "Asset": {
+    "Type": "Azure Tenant,Entra User,AD Certificate Template,AD Container,AD Domain,AD Group,AD OU,AD Security Principal,AD User",
+    "Environment": "Active Directory,Entra,Google Workspace",
+    "Enriched": {
+      "Name": null,
+      "Privileged": true
+    }
+  },
+  "Detection": {
+    "Exposure Reason": "<Specify why the exposure resulted in a detection>",
+    "Description": "<More information explaining the description>",
+    "Impact": "<Potential impact if the detection is not mitigated or remediated>",
+    "Recommended Actions": ["what","to","do"],
+    "References": [
+      "Name": "<Name of Source>",
+      "Link": "<https://link.to.referece>"
+    ],
+    "Mitre ATT&CK": {
+      "ID": null,
+      "Name": null,
+      "Link": null
+    },
+    "Detection Script": {
+      "Script Type": null,
+      "Script": null
+    },
+    "Enriched": {
+      "Date": null
+    }
+  }
+}
